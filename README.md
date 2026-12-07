@@ -1,5 +1,8 @@
 # 🚀 Mostofa Tanim Anik
 
+**Portfolio:** [mostofatanimanik.is-a.dev](https://mostofatanimanik.is-a.dev): projects, skills, experience and resume in one place.
+
+
 <div align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=2800&pause=2000&color=00D4FF&center=true&vCenter=true&width=940&lines=Senior+Software+Engineer+%7C+Shopify+Expert;Full-Stack+Developer+%7C+14%2B+Years+Experience;AI+Enthusiast+%7C+E-commerce+Specialist;Problem+Solver+%7C+Innovation+Driver" alt="Typing SVG" />
 </div>
