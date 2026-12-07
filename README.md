@@ -52,46 +52,101 @@ As a **Fiverr Pro vetted freelancer** I hold a perfect **5.0 rating**, and as an
 
 ---
 
+## 💼 Professional Experience
+
+<div align="center">
+
+### ⏳ 14 years in software · working without a break since July 2013
+
+</div>
+
+```mermaid
+gantt
+    title Where the 14 years went (roles overlap)
+    dateFormat YYYY-MM
+    axisFormat %Y
+    todayMarker off
+    section Freelance
+    Upwork · Top Rated Full-Stack Developer · 11 yrs        :done, up, 2013-07, 2024-08
+    Fiverr Pro · Vetted Full-Stack and Shopify Developer · 10 yrs :active, fv, 2017-01, 2026-12
+    freelancer.com · UI Engineer · 5 yrs                    :done, fl, 2017-01, 2021-10
+    section Leadership
+    DSPLACE Inc · Chief Technology Officer · 5 yrs          :crit, ds, 2019-12, 2024-09
+    section Education
+    North South University · BSc in CSE · 4 yrs             :done, nsu, 2019-01, 2023-12
+    section AI
+    Microsoft Copilot team · Software Engineer Intern       :ms, 2024-01, 2025-12
+    Outlier AI · AI Content Evaluator                       :ol, 2024-01, 2025-12
+    Babel Audio · Bengali Native Speaker                    :ba, 2024-01, 2025-12
+    Invisible Technologies · Master SWE Specialist, AI      :active, inv, 2025-09, 2026-12
+```
+
+<div align="center">
+
+### 🚀 Current Roles
+
+| | Position | Company | Duration | Time | Key Responsibilities |
+|:-:|---|---|---|:-:|---|
+| <img src="assets/orgs/invisible.png" alt="Invisible Technologies" height="22"> | **Master Software Engineering Specialist (AI)** | Invisible Technologies | Sep 2025 – Present | **1+ yr** | AI automation pipelines, evaluation workflows, backend integration and process scalability |
+| <img src="assets/orgs/fiverr.svg" alt="Fiverr" height="22"> | **Fiverr Pro (Vetted) Full-Stack & Shopify Developer** | Fiverr | Jan 2017 – Present | **10 yrs** | Vetted by the Fiverr Pro team; Shopify Plus, custom apps, WordPress/WooCommerce, APIs, SaaS and AI builds for global clients |
+
+### 📂 Previous Experience
+
+| | Position | Company | Duration | Time | Key Achievements |
+|:-:|---|---|---|:-:|---|
+| <img src="assets/orgs/microsoft.svg" alt="Microsoft" height="22"> | **Junior Software Engineer Intern** | Microsoft (Copilot team, MSFT264) | 2024 – 2025 | **1 yr** | Backend development with Node.js, Express.js and PostgreSQL; scalable API services |
+| <img src="assets/orgs/outlier.svg" alt="Outlier AI" height="22"> | **AI Content Evaluator** | SRT (Meta) – Outlier AI | 2024 – 2025 | **1 yr** | AI response validation, multilingual content evaluation (Bengali), linguistic QA |
+| 🎙️ | **Bengali Native Speaker** | Babel Audio | 2024 – 2025 | **1 yr** | Voice data contribution and linguistic validation for speech recognition models |
+| <img src="assets/orgs/dsplace.png" alt="DSPLACE Inc" height="22"> | **Chief Technology Officer (CTO)** | DSPLACE Inc | Dec 2019 – Sep 2024 | **5 yrs** | Shopify development, custom coding, APIs, GraphQL, Meta Ads integration, tech strategy |
+| 🖥️ | **UI Engineer** | freelancer.com | Jan 2017 – Oct 2021 | **5 yrs** | Part-time front-end and interface work for clients |
+| <img src="assets/orgs/upwork.svg" alt="Upwork" height="22"> | **Full Stack Developer (Top Rated)** | Upwork | Jul 2013 – Aug 2024 | **11 yrs** | 1,000+ projects delivered, MERN stack specialisation, international client management |
+
+<sub>Times are rounded. Roles ran in parallel, so they add up to more than the 14 calendar years from 2013 to today.</sub>
+
+</div>
+
+---
+
 ## 🎓 Education
 
 <div align="center">
+
+<img src="assets/orgs/nsu.svg" alt="North South University" height="64">
 
 ### 📚 North South University
 **Bachelor of Science in Computer Science & Engineering (CSE)**<br>
 **2019 – 2023** · **A Grade**
 
-</div>
+#### 📖 Courses I studied
 
-**📖 Relevant coursework**
+| Code | Course | What it gave me |
+|:-:|---|---|
+| **CSE440** | Artificial Intelligence | Search, reasoning and intelligent agents |
+| **CSE445** | Machine Learning | Model training and evaluation |
+| **CSE327** | Software Engineering | Requirements, system design, team delivery |
+| **CSE311** | Database Systems | Relational design, SQL and management |
+| **CSE323** | Operating Systems Design | Processes, memory and concurrency |
+| **CSE215** | Programming Language II (Java) | Object-oriented programming |
+| **CSE115** | Programming Language I | Programming fundamentals in C |
+
+#### 🧱 Core of the programme
+
+| | | | |
+|---|---|---|---|
+| Data Structures & Algorithms | Design & Analysis of Algorithms | Discrete Mathematics | Digital Logic Design |
+| Computer Organisation & Architecture | Microprocessors & Embedded Systems | Computer Networks | Senior Capstone Design |
+
+#### 📖 Relevant Coursework
 
 | | | |
 |---|---|---|
-| Software Engineering & System Design | Data Structures & Algorithms | Web & Application Development |
-| Database Systems & Management | Artificial Intelligence & Machine Learning | Network & Communication Systems |
+| Software Engineering & System Design | Data Structures & Algorithms | Web Development & Application Development |
+| Database Systems & Management | Artificial Intelligence & Machine Learning | Network and Communication Systems |
 
-**🏛️ University excellence:** North South University is a leading private university in Bangladesh, known for a rigorous Computer Science programme and an industry-focused curriculum. My senior design project was a real-time **AI weapon detection system** built with YOLOv7.
+### 🏛️ University Excellence
+**North South University** is a leading private university in Bangladesh, known for a rigorous Computer Science programme and an industry-focused curriculum. My senior design project was a real-time **AI weapon detection system** built with YOLOv7.
 
----
-
-## 💼 Professional Experience
-
-### 🚀 Current roles
-
-| Position | Company | Duration | Key responsibilities |
-|---|---|---|---|
-| **Master Software Engineering Specialist (AI)** | Invisible Technologies | 2025 – Present | AI automation pipelines, evaluation workflows, backend integration and process scalability |
-| **Fiverr Pro (Vetted) Full-Stack & Shopify Developer** | Fiverr | 2017 – Present | Vetted by the Fiverr Pro team; Shopify Plus, custom apps, WordPress/WooCommerce, APIs, SaaS and AI builds for global clients |
-
-### 📂 Previous experience
-
-| Position | Company | Duration | Key achievements |
-|---|---|---|---|
-| **Junior Software Engineer Intern** | Microsoft (Copilot team, MSFT264) | 2024 – 2025 | Backend development with Node.js, Express.js and PostgreSQL; scalable API services |
-| **AI Content Evaluator** | SRT (Meta) – Outlier AI | 2024 – 2025 | AI response validation, multilingual content evaluation (Bengali), linguistic QA |
-| **Bengali Native Speaker** | Babel Audio | 2024 – 2025 | Voice data contribution and linguistic validation for speech recognition models |
-| **Chief Technology Officer (CTO)** | DSPLACE Inc | 2019 – 2024 | Shopify development, custom coding, APIs, GraphQL, Meta Ads integration, tech strategy |
-| **UI Engineer** | freelancer.com | 2017 – 2021 | Part-time front-end and interface work for clients |
-| **Full Stack Developer (Top Rated)** | Upwork | 2013 – 2024 | 1,000+ projects delivered, MERN stack specialisation, international client management |
+</div>
 
 ---
 
