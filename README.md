@@ -92,12 +92,13 @@ Most of my production work lives in private client repositories: Shopify Plus ch
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=aniktanims&show_icons=true&hide_border=true&count_private=true&title_color=0F5C45&icon_color=D8402B&text_color=34433D&bg_color=F4EFE6&rank_icon=github" alt="GitHub stats">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aniktanims&layout=compact&hide_border=true&langs_count=8&title_color=0F5C45&text_color=34433D&bg_color=F4EFE6" alt="Top languages">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aniktanims&theme=default" alt="GitHub profile details" width="100%">
+
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aniktanims&theme=default" alt="GitHub stats">
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aniktanims&theme=default" alt="Repositories per language">
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=aniktanims&theme=default" alt="Most committed languages">
 
 <img src="https://streak-stats.demolab.com/?user=aniktanims&hide_border=true&background=F4EFE6&ring=0F5C45&fire=D8402B&currStreakLabel=0F5C45&sideLabels=34433D&currStreakNum=10201B&sideNums=10201B&dates=6b7a75" alt="GitHub streak">
-
-<img src="https://github-profile-trophy.vercel.app/?username=aniktanims&theme=flat&no-frame=true&no-bg=true&column=7&margin-w=8" alt="GitHub trophies">
 
 </div>
 
