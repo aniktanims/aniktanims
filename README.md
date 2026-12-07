@@ -1,122 +1,351 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:0F5C45,55:10201B,100:D8402B&text=Mostofa%20Tanim%20Anik&fontColor=ffffff&fontSize=52&fontAlignY=36&desc=Senior%20Software%20Engineer&descSize=20&descAlignY=58&animation=fadeIn" alt="Mostofa Tanim Anik, Senior Software Engineer" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0D1117,45:0F5C45,100:D8402B&text=Mostofa%20Tanim%20Anik&fontColor=ffffff&fontSize=54&fontAlignY=36&desc=Senior%20Software%20Engineer%20%C2%B7%20Shopify%20Plus%20%C2%B7%20AI%20Agents%20%C2%B7%20Full-Stack&descSize=18&descAlignY=58&animation=fadeIn" alt="Mostofa Tanim Anik, Senior Software Engineer" width="100%">
 
-<a href="https://mostofatanimanik.is-a.dev">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2600&pause=900&color=0F5C45&center=true&vCenter=true&width=720&lines=SHOPIFY+PLUS+ENGINEER;AI+AGENT+ENGINEER;FULL-STACK+SAAS+BUILDER;14+YEARS+%C2%B7+1000%2B+PROJECTS+%C2%B7+5.0+FIVERR+PRO" alt="Shopify Plus engineer, AI agent engineer, full-stack SaaS builder">
-</a>
+<a href="https://mostofatanimanik.is-a.dev"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=1200&color=2DD4A7&center=true&vCenter=true&width=900&lines=Senior+Software+Engineer+%7C+Shopify+Plus+Expert;Full-Stack+Developer+%7C+14+Years+of+Experience;AI+Agent+Engineer+%7C+E-commerce+Specialist;Problem+Solver+%7C+Innovation+Driver" alt="Senior Software Engineer, Shopify Plus expert, full-stack developer, AI agent engineer"></a>
 
 <br>
 
-<a href="https://mostofatanimanik.is-a.dev"><img src="https://img.shields.io/badge/Portfolio-mostofatanimanik.is--a.dev-0F5C45?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
-<a href="https://mostofatanimanik.is-a.dev/Mostofa-Tanim-Anik-Resume.pdf"><img src="https://img.shields.io/badge/Resume-Download_PDF-D8402B?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume"></a>
-<a href="https://wa.me/13463062541"><img src="https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
-<a href="https://www.linkedin.com/in/mostofatanimanik"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="https://www.fiverr.com/aniktanims"><img src="https://img.shields.io/badge/Fiverr_Pro-5.0_rating-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr Pro"></a>
+<a href="https://mostofatanimanik.is-a.dev"><img src="assets/badges/portfolio-mostofatanimanik-is-a-dev.svg" alt="Portfolio" height="28"></a>
+<a href="https://mostofatanimanik.is-a.dev/Mostofa-Tanim-Anik-Resume.pdf"><img src="assets/badges/resume-download-pdf.svg" alt="Resume" height="28"></a>
+<a href="https://wa.me/13463062541"><img src="assets/badges/whatsapp-chat.svg" alt="WhatsApp" height="28"></a>
+<a href="https://www.linkedin.com/in/mostofatanimanik"><img src="assets/badges/linkedin-connect.svg" alt="LinkedIn" height="28"></a>
+<a href="https://www.fiverr.com/aniktanims"><img src="assets/badges/fiverr-pro-5-0-rating.svg" alt="Fiverr Pro" height="28"></a>
+
+<br><br>
+
+<img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="420" alt="">
 
 </div>
 
-## Hi, I'm Anik
+---
 
-I design and ship production software: full-stack SaaS platforms, APIs and integrations, AI agents, and deep Shopify Plus engineering. I have been building for clients in the US, UK, Europe and the Middle East since 2013.
+## 🌟 About Me
 
+```text
+🎯 Senior Software Engineer & Shopify Plus Expert (14 years)
+🌍 Bangladesh · working remotely in US and UK hours
+💼 Full-Stack Developer | E-commerce Specialist | AI Agent Engineer
+🔥 Passionate about scalable solutions & cutting-edge technologies
+🌱 Always learning & exploring new technologies
+🎨 Inspired by modern design systems like shadcn/ui
+💬 Languages: Bengali (Native), English (Fluent)
+```
+
+I'm **Mostofa Tanim Anik**, a **North South University** graduate with a **B.Sc. in Computer Science & Engineering**, and a Senior Software Engineer with 14 years of experience in full-stack development and e-commerce. I build robust, scalable web applications with a focus on user experience, performance and modern technology. My work spans Shopify and Shopify Plus, WordPress/WooCommerce, Node.js, React, Next.js and AI/ML integration.
+
+As a **Fiverr Pro vetted freelancer** I hold a perfect **5.0 rating**, and as an **Upwork Top Rated** developer I delivered **1,000+ projects** for clients in the US, UK, Europe and the Middle East. I turn complex business requirements into elegant, working solutions that drive results.
+
+<div align="center">
 <table>
 <tr>
 <td align="center"><b>14 yrs</b><br><sub>of experience</sub></td>
-<td align="center"><b>1000+</b><br><sub>projects delivered</sub></td>
+<td align="center"><b>1,000+</b><br><sub>projects delivered</sub></td>
 <td align="center"><b>196</b><br><sub>skills listed</sub></td>
 <td align="center"><b>40</b><br><sub>documented projects</sub></td>
 <td align="center"><b>5.0 / 5</b><br><sub>Fiverr Pro rating</sub></td>
 </tr>
 </table>
-
-- **Now:** Master Software Engineering Specialist (AI) at Invisible Technologies
-- **Before:** CTO of DSPLACE Inc (2019 to 2024), Microsoft Copilot team internship, Upwork Top Rated since 2013
-- **Education:** B.Sc. in Computer Science and Engineering, North South University
-- **Works:** remotely from Bangladesh, in US and UK hours
+</div>
 
 > The full story, with every project animated, lives at **[mostofatanimanik.is-a.dev](https://mostofatanimanik.is-a.dev)**. It has a recruiter mode, an AI assistant you can ask about my work, and a resume in the browser console.
 
-## What I work on
+---
 
-| Area | What that means |
-|---|---|
-| **Shopify and Shopify Plus** | Checkout Extensibility, Checkout UI Extensions, Shopify Functions, Scripts-to-Functions migration, public and private apps, Hydrogen, theme engineering |
-| **AI agents and LLMs** | Agents and tool use with Claude, OpenAI and Gemini, MCP, RAG, chatbots and curators, computer vision, model evaluation |
-| **Full-stack and SaaS** | Next.js, React, TypeScript, Node.js, Python, FastAPI, PostgreSQL, Prisma and Drizzle, auth and roles |
-| **APIs and integrations** | REST, GraphQL and SOAP, webhooks, payments, SMS and email, ERP and CRM sync |
-| **SEO and analytics** | Technical SEO, structured data, Search Console, GA4 with custom event tracking |
-
-## Tech I reach for
+## 🎓 Education
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,express,python,fastapi,php,graphql,postgres,mysql,mongodb,sqlite,supabase,prisma&perline=8" alt="TypeScript, JavaScript, React, Next.js, Node.js, Express, Python, FastAPI, PHP, GraphQL, PostgreSQL, MySQL, MongoDB, SQLite, Supabase, Prisma">
-
-<img src="https://skillicons.dev/icons?i=tailwind,html,css,sass,vite,remix,flutter,dart,docker,aws,vercel,githubactions,git,figma,wordpress,pytorch&perline=8" alt="Tailwind CSS, HTML, CSS, Sass, Vite, Remix, Flutter, Dart, Docker, AWS, Vercel, GitHub Actions, Git, Figma, WordPress, PyTorch">
-
-<br><br>
-
-<img src="https://img.shields.io/badge/Shopify_Plus-7AB55C?style=flat-square&logo=shopify&logoColor=white" alt="Shopify Plus">
-<img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude">
-<img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI">
-<img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini">
-<img src="https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="Model Context Protocol">
-<img src="https://img.shields.io/badge/WooCommerce-96588A?style=flat-square&logo=woocommerce&logoColor=white" alt="WooCommerce">
-<img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" alt="Stripe">
-<img src="https://img.shields.io/badge/Twilio-F22F46?style=flat-square&logo=twilio&logoColor=white" alt="Twilio">
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV">
-<img src="https://img.shields.io/badge/Google_Search_Console-458CF5?style=flat-square&logo=googlesearchconsole&logoColor=white" alt="Google Search Console">
-<img src="https://img.shields.io/badge/Google_Analytics_4-E37400?style=flat-square&logo=googleanalytics&logoColor=white" alt="Google Analytics 4">
+### 📚 North South University
+**Bachelor of Science in Computer Science & Engineering (CSE)**<br>
+**2019 – 2023** · **A Grade**
 
 </div>
 
-## Open-source projects
+**📖 Relevant coursework**
+
+| | | |
+|---|---|---|
+| Software Engineering & System Design | Data Structures & Algorithms | Web & Application Development |
+| Database Systems & Management | Artificial Intelligence & Machine Learning | Network & Communication Systems |
+
+**🏛️ University excellence:** North South University is a leading private university in Bangladesh, known for a rigorous Computer Science programme and an industry-focused curriculum. My senior design project was a real-time **AI weapon detection system** built with YOLOv7.
+
+---
+
+## 💼 Professional Experience
+
+### 🚀 Current roles
+
+| Position | Company | Duration | Key responsibilities |
+|---|---|---|---|
+| **Master Software Engineering Specialist (AI)** | Invisible Technologies | 2025 – Present | AI automation pipelines, evaluation workflows, backend integration and process scalability |
+| **Fiverr Pro (Vetted) Full-Stack & Shopify Developer** | Fiverr | 2017 – Present | Vetted by the Fiverr Pro team; Shopify Plus, custom apps, WordPress/WooCommerce, APIs, SaaS and AI builds for global clients |
+
+### 📂 Previous experience
+
+| Position | Company | Duration | Key achievements |
+|---|---|---|---|
+| **Junior Software Engineer Intern** | Microsoft (Copilot team, MSFT264) | 2024 – 2025 | Backend development with Node.js, Express.js and PostgreSQL; scalable API services |
+| **AI Content Evaluator** | SRT (Meta) – Outlier AI | 2024 – 2025 | AI response validation, multilingual content evaluation (Bengali), linguistic QA |
+| **Bengali Native Speaker** | Babel Audio | 2024 – 2025 | Voice data contribution and linguistic validation for speech recognition models |
+| **Chief Technology Officer (CTO)** | DSPLACE Inc | 2019 – 2024 | Shopify development, custom coding, APIs, GraphQL, Meta Ads integration, tech strategy |
+| **UI Engineer** | freelancer.com | 2017 – 2021 | Part-time front-end and interface work for clients |
+| **Full Stack Developer (Top Rated)** | Upwork | 2013 – 2024 | 1,000+ projects delivered, MERN stack specialisation, international client management |
+
+---
+
+## 🛠️ Tech Arsenal
+
+<div align="center">
+
+### 🚀 Frontend & UI/UX
+<img src="assets/badges/react.svg" alt="React" height="28"> <img src="assets/badges/next-js.svg" alt="Next.js" height="28"> <img src="assets/badges/typescript.svg" alt="TypeScript" height="28"> <img src="assets/badges/tailwind-css.svg" alt="Tailwind CSS" height="28"> <img src="assets/badges/shadcn-ui.svg" alt="shadcn/ui" height="28"> <img src="assets/badges/html5.svg" alt="HTML5" height="28"> <img src="assets/badges/css3.svg" alt="CSS3" height="28"> <img src="assets/badges/remix.svg" alt="Remix" height="28"> <img src="assets/badges/vite.svg" alt="Vite" height="28">
+
+### ⚡ Backend & Database
+<img src="assets/badges/node-js.svg" alt="Node.js" height="28"> <img src="assets/badges/express.svg" alt="Express" height="28"> <img src="assets/badges/python.svg" alt="Python" height="28"> <img src="assets/badges/fastapi.svg" alt="FastAPI" height="28"> <img src="assets/badges/postgresql.svg" alt="PostgreSQL" height="28"> <img src="assets/badges/mongodb.svg" alt="MongoDB" height="28"> <img src="assets/badges/mysql.svg" alt="MySQL" height="28"> <img src="assets/badges/redis.svg" alt="Redis" height="28"> <img src="assets/badges/graphql.svg" alt="GraphQL" height="28"> <img src="assets/badges/prisma.svg" alt="Prisma" height="28"> <img src="assets/badges/supabase.svg" alt="Supabase" height="28">
+
+### 🛍️ E-commerce & CMS
+<img src="assets/badges/shopify-plus.svg" alt="Shopify Plus" height="28"> <img src="assets/badges/checkout-extensibility.svg" alt="Checkout Extensibility" height="28"> <img src="assets/badges/shopify-functions.svg" alt="Shopify Functions" height="28"> <img src="assets/badges/liquid.svg" alt="Liquid" height="28"> <img src="assets/badges/hydrogen.svg" alt="Hydrogen" height="28"> <img src="assets/badges/woocommerce.svg" alt="WooCommerce" height="28"> <img src="assets/badges/wordpress.svg" alt="WordPress" height="28"> <img src="assets/badges/php.svg" alt="PHP" height="28"> <img src="assets/badges/stripe.svg" alt="Stripe" height="28">
+
+### 🤖 AI & ML
+<img src="assets/badges/claude.svg" alt="Claude" height="28"> <img src="assets/badges/openai.svg" alt="OpenAI" height="28"> <img src="assets/badges/gemini.svg" alt="Gemini" height="28"> <img src="assets/badges/mcp.svg" alt="MCP" height="28"> <img src="assets/badges/pytorch.svg" alt="PyTorch" height="28"> <img src="assets/badges/tensorflow.svg" alt="TensorFlow" height="28"> <img src="assets/badges/scikit-learn.svg" alt="scikit-learn" height="28"> <img src="assets/badges/opencv.svg" alt="OpenCV" height="28"> <img src="assets/badges/numpy.svg" alt="NumPy" height="28"> <img src="assets/badges/pandas.svg" alt="Pandas" height="28">
+
+### 🧰 Tools & DevOps
+<img src="assets/badges/docker.svg" alt="Docker" height="28"> <img src="assets/badges/aws.svg" alt="AWS" height="28"> <img src="assets/badges/vercel.svg" alt="Vercel" height="28"> <img src="assets/badges/git.svg" alt="Git" height="28"> <img src="assets/badges/github-actions.svg" alt="GitHub Actions" height="28"> <img src="assets/badges/vs-code.svg" alt="VS Code" height="28"> <img src="assets/badges/postman.svg" alt="Postman" height="28"> <img src="assets/badges/figma.svg" alt="Figma" height="28"> <img src="assets/badges/jira.svg" alt="Jira" height="28"> <img src="assets/badges/notion.svg" alt="Notion" height="28">
+
+### 📈 SEO & Analytics
+<img src="assets/badges/google-search-console.svg" alt="Google Search Console" height="28"> <img src="assets/badges/google-analytics-4.svg" alt="Google Analytics 4" height="28"> <img src="assets/badges/technical-seo.svg" alt="Technical SEO" height="28"> <img src="assets/badges/structured-data.svg" alt="Structured Data" height="28"> <img src="assets/badges/meta-ads.svg" alt="Meta Ads" height="28">
+
+</div>
+
+### 📊 Data & AI tools
+- **Data labelling & annotation:** LabelImg, CVAT, Labelbox
+- **AI/ML:** agents and tool use, MCP, RAG, CNN, YOLOv7, object detection, image classification, model evaluation
+- **Development practices:** version control (Git), project management (Jira, Notion)
+- **Testing & QA:** unit testing (Jest), API testing (Postman), Chrome DevTools
+
+---
+
+## 🛍️ Shopify Expertise
+
+<table>
+<tr>
+<td valign="top" width="50%">
+
+### 🎨 Custom Shopify development
+- **Theme customisation:** complete redesigns with custom sections
+- **App development:** private and public apps for extra functionality
+- **Checkout:** Checkout Extensibility, UI Extensions, Shopify Functions, Scripts-to-Functions migration
+- **Liquid templating:** advanced custom code beyond default limits
+- **Performance optimisation:** speed and SEO improvements
+- **E-commerce solutions:** complex store setups with custom features
+
+</td>
+<td valign="top" width="50%">
+
+### 📈 Proven track record
+- **1,000+ projects delivered** across Upwork, Fiverr and direct clients
+- **5.0 star rating** on Fiverr Pro
+- **Client satisfaction:** repeat clients and long-term partnerships
+- **Industry experience:** fashion, food, luxury homes, gaming, healthcare, real estate, digital marketing
+
+</td>
+</tr>
+</table>
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aniktanims&theme=github_dark" alt="GitHub profile details and contribution graph" width="100%">
+
+<img height="190" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aniktanims&theme=github_dark" alt="GitHub stats">
+<img height="190" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=aniktanims&theme=github_dark&utcOffset=6" alt="Commits by hour of day">
+
+<img height="190" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aniktanims&theme=github_dark" alt="Repositories per language">
+<img height="190" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=aniktanims&theme=github_dark" alt="Most committed languages">
+
+### 🔥 Streak
+<img src="https://streak-stats.demolab.com/?user=aniktanims&theme=github-dark-blue&hide_border=true&background=0D1117&ring=2DD4A7&fire=FF6B35&currStreakNum=FF6B35&currStreakLabel=2DD4A7&sideLabels=58A6FF&sideNums=C9D1D9&dates=8B949E" alt="GitHub streak">
+
+### 🗓️ Contribution calendar
+<img src="https://ghchart.rshah.org/0F5C45/aniktanims" alt="Contribution calendar for the last year" width="100%">
+
+<!--EXTRA-ANALYTICS-->
+
+</div>
+
+---
+
+## 🎯 Current Focus
+
+- 🔭 **AI integration:** building AI agents and AI-powered e-commerce solutions
+- 🌱 **Advanced ML:** deep learning applications for business intelligence
+- 👯 **Open source:** contributing to developer community projects
+- 💬 **Expert consulting:** Shopify, WordPress and full-stack development
+- 📫 **Freelance services:** available for custom development projects
+- ⚡ **Innovation:** exploring cutting-edge web technologies
+
+---
+
+## 🌟 Featured Projects
+
+<div align="center">
+
+<a href="https://mostofatanimanik.is-a.dev/projects.html"><img src="assets/badges/all-40-projects-see-them-animated.svg" alt="All 40 projects" height="28"></a>
+<a href="https://github.com/aniktanims/aniktanims/blob/main/Mostofa-Tanim-Anik-Resume.pdf"><img src="assets/badges/resume-view-my-resume.svg" alt="Resume" height="28"></a>
+<a href="https://www.fiverr.com/aniktanims"><img src="assets/badges/fiverr-profile-visit-fiverr.svg" alt="Fiverr profile" height="28"></a>
+
+</div>
+
+### 🛒 Shopify projects
+- **Be Sanna:** organic food e-commerce with custom sections
+- **365 Luxury House:** real estate platform in Dubai
+- **DSPLACE:** upscale essentials brand development
+- **BloxBasket:** gaming store with custom patches
+- **Digital marketing agency:** Dubai-based agency website
+
+### 🌐 WordPress / WooCommerce projects
+- **365 Laundry:** laundry services e-commerce
+- **Fine Dining:** restaurant website development
+- **Volare The Woodlands:** ticketing and subscription platform
+- **Multiple migrations:** site transfers and backups
+
+### 🤖 AI & ML projects
+- **[AI weapon detection system](https://github.com/aniktanims/Weapon-Detection-YoloV7-AI-ML-Live-Webcam):** real-time weapon detection with YOLOv7, CNN, OpenCV and PyTorch
+- **[Artificial intelligent house rental system](https://github.com/aniktanims/Ai-Intelligent-House-Rental-System):** property search with geolocation
+- **[AI support chatbot](https://github.com/aniktanims/Support-ChatBot-Using-ChatGPT-AI):** customer support on the ChatGPT API
+- **[Meta Marketplace automation](https://github.com/aniktanims/Meta-Marketplace-Pickaboo-Automation-Chrome-Extension):** Chrome extension for automated product listing
+
+### 📱 Development projects
+- **MERN stack applications:** 1,000+ projects delivered on Upwork
+- **Custom web applications:** full-stack solutions with modern frameworks
+- **E-commerce platforms:** complete store setups and custom integrations
+
+### 🧩 Open source on this profile
 
 | Project | What it does | Stack |
 |---|---|---|
 | [Shopify Serverless Upload](https://github.com/aniktanims/Shopify-Serverless-Upload-MTA) | Customer photo upload for Shopify stores through the Files API and a Vercel function | Liquid, JavaScript, Vercel |
-| [Real-time weapon detection](https://github.com/aniktanims/Weapon-Detection-YoloV7-AI-ML-Live-Webcam) | Detects weapons in live webcam video with YOLOv7 | Python, PyTorch, OpenCV |
 | [MetaINFO Updater](https://github.com/aniktanims/Image-MetaInfo-EXIF-IPTC-XMP-Bulk-Updater) | Bulk EXIF, IPTC and XMP editor for photos | Python, FastAPI, React |
-| [AI customer-support chatbot](https://github.com/aniktanims/Support-ChatBot-Using-ChatGPT-AI) | Support chatbot built on the OpenAI API | TypeScript |
-| [Marketplace automation extension](https://github.com/aniktanims/Meta-Marketplace-Pickaboo-Automation-Chrome-Extension) | Chrome extension that fills Marketplace listings from catalogue data | JavaScript |
 | [Car dashcam viewer](https://github.com/aniktanims/car-dashcam-viewer) | Plays dashcam footage with synchronised GPS, speed and G-force | JavaScript |
 | [IPTV app](https://github.com/aniktanims/iptv_app_mta) | Cross-platform streaming app | Flutter, Dart |
-| [AI house rental system](https://github.com/aniktanims/Ai-Intelligent-House-Rental-System) | Search rental homes by area | PHP, MySQL |
 | [Dice outcome prediction](https://github.com/aniktanims/Dice_Prediction) | Predicts the next roll of a three-dice game from history | Python, scikit-learn |
 | [This portfolio](https://github.com/aniktanims/aniktanims.github.io) | The animated site itself, generated by one Python script | HTML, CSS, JavaScript, Python |
 
-Most of my production work lives in private client repositories: Shopify Plus checkout apps, a college management system, a dealer catalogue SaaS, an AI gift curator and more. [See all 40 projects](https://mostofatanimanik.is-a.dev/projects.html).
+Most of my production work lives in private client repositories: Shopify Plus checkout apps, a college management system, a dealer catalogue SaaS, an AI gift curator and more.
 
-## GitHub activity
+---
+
+## 🎨 Design Philosophy
+
+Inspired by **shadcn/ui** and modern design systems, I believe in:
+
+- ✨ **Minimalism:** less is more
+- 🌙 **Dark mode first:** better for the eyes, cooler aesthetic
+- 📱 **Mobile-first:** responsive design is non-negotiable
+- ♿ **Accessibility:** inclusive design for everyone
+- ⚡ **Performance:** fast, efficient, optimised
+
+---
+
+## 🏆 Achievements & Milestones
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aniktanims&theme=default" alt="GitHub profile details" width="100%">
-
-<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aniktanims&theme=default" alt="GitHub stats">
-<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aniktanims&theme=default" alt="Repositories per language">
-<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=aniktanims&theme=default" alt="Most committed languages">
-
-<img src="https://streak-stats.demolab.com/?user=aniktanims&hide_border=true&background=F4EFE6&ring=0F5C45&fire=D8402B&currStreakLabel=0F5C45&sideLabels=34433D&currStreakNum=10201B&sideNums=10201B&dates=6b7a75" alt="GitHub streak">
+| 🏆 Achievement | 🎯 Description |
+|---|---|
+| 🎓 **B.Sc. in CSE** | North South University, A Grade |
+| 🚀 **Fiverr Pro Vetted** | Recognised for expertise in web development |
+| 💻 **14 Years of Experience** | Senior Software Engineer milestone |
+| ⭐ **5.0 Rating** | Perfect score on Fiverr Pro |
+| 🥇 **Upwork Top Rated** | 1,000+ projects delivered since 2013 |
+| 🛒 **Shopify Expert** | Specialised in e-commerce and Shopify Plus development |
+| 🤖 **AI/ML Integration** | Deployed ML models and AI agents in production |
+| 📚 **Tech Consultant** | Expert guidance to businesses |
+| 🎯 **Client Satisfaction** | Repeat clients and long-term partnerships |
+| 🏆 **Senior Design Project** | AI weapon detection system using YOLOv7 |
+| 🏅 **Microsoft Intern** | Copilot team (MSFT264), backend development |
 
 </div>
 
-## Let's talk
+---
 
-Have a hard problem in your store or product? Send me the link and what's broken or missing.
+## 💼 Professional Services
+
+<table>
+<tr>
+<td valign="top" width="33%">
+
+### 🛍️ Shopify
+- ✅ Custom theme development and customisation
+- ✅ App integration and private app development
+- ✅ Performance optimisation and speed improvements
+- ✅ E-commerce functionality enhancements
+- ✅ Migration from other platforms to Shopify
+
+</td>
+<td valign="top" width="33%">
+
+### 🌐 WordPress / WooCommerce
+- ✅ Website development and customisation
+- ✅ WooCommerce store setup and optimisation
+- ✅ Plugin development and error fixing
+- ✅ Site migration and backup services
+- ✅ Security enhancements and maintenance
+
+</td>
+<td valign="top" width="33%">
+
+### 💻 Full-stack
+- ✅ React / Next.js application development
+- ✅ Node.js backend APIs and services
+- ✅ Database design and optimisation
+- ✅ AI/ML feature integration
+- ✅ Complete project delivery
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🤝 Let's Connect & Collaborate
 
 <div align="center">
 
-<a href="https://wa.me/13463062541"><img src="https://img.shields.io/badge/WhatsApp-%2B1_346_306_2541-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
-<a href="https://www.linkedin.com/in/mostofatanimanik"><img src="https://img.shields.io/badge/LinkedIn-mostofatanimanik-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="https://www.fiverr.com/aniktanims"><img src="https://img.shields.io/badge/Fiverr-aniktanims-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr"></a>
-<a href="https://mostofatanimanik.is-a.dev"><img src="https://img.shields.io/badge/Website-is--a.dev-0F5C45?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
+### 🌐 Social links
+<a href="https://www.linkedin.com/in/mostofatanimanik/"><img src="assets/badges/linkedin.svg" alt="LinkedIn" height="28"></a>
+<a href="https://fiverr.com/aniktanims"><img src="assets/badges/fiverr.svg" alt="Fiverr" height="28"></a>
+<a href="https://twitter.com/aniktanims"><img src="assets/badges/twitter.svg" alt="Twitter" height="28"></a>
+<a href="https://instagram.com/aniktanims"><img src="assets/badges/instagram.svg" alt="Instagram" height="28"></a>
+<a href="https://youtube.com/@aniktanims"><img src="assets/badges/youtube.svg" alt="YouTube" height="28"></a>
 
-<br><br>
+### 💌 Contact me
+<a href="mailto:anikrtsb@gmail.com"><img src="assets/badges/gmail.svg" alt="Gmail" height="28"></a>
+<a href="https://wa.me/13463062541"><img src="assets/badges/whatsapp-1-346-306-2541.svg" alt="WhatsApp" height="28"></a>
+<a href="https://discord.gg/aniktanims"><img src="assets/badges/discord.svg" alt="Discord" height="28"></a>
+<a href="https://mostofatanimanik.is-a.dev"><img src="assets/badges/website-mostofatanimanik-is-a-dev.svg" alt="Website" height="28"></a>
 
-<img src="https://komarev.com/ghpvc/?username=aniktanims&label=Profile+views&color=0F5C45&style=flat-square" alt="Profile views">
+### 📊 Profile views
+<img src="https://komarev.com/ghpvc/?username=aniktanims&label=Profile%20Views&color=0F5C45&style=flat" alt="Profile views">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:D8402B,45:10201B,100:0F5C45" alt="" width="100%">
+</div>
+
+---
+
+<div align="center">
+
+### 🎯 Professional quote
+> "I don't just write code; I craft digital experiences that solve real-world problems and drive business growth." — Mostofa Tanim Anik
+
+<img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" width="160" alt="">
+
+**⭐ Ready to bring your ideas to life? Let's build something extraordinary together! ⭐**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:D8402B,45:0F5C45,100:0D1117" alt="" width="100%">
 
 </div>
