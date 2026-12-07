@@ -87,19 +87,19 @@ gantt
 
 | | Position | Company | Duration | Time | Key Responsibilities |
 |:-:|---|---|---|:-:|---|
-| <img src="assets/orgs/invisible-tile.svg" alt="Invisible Technologies" height="30"> | **Master Software Engineering Specialist (AI)** | Invisible Technologies | Sep 2025 – Present | **1+&nbsp;yr** | AI automation pipelines, evaluation workflows, backend integration and process scalability |
-| <img src="assets/orgs/fiverr-tile.svg" alt="Fiverr" height="30"> | **Fiverr Pro (Vetted) Full-Stack & Shopify Developer** | Fiverr | Jan 2017 – Present | **10&nbsp;yrs** | Vetted by the Fiverr Pro team; Shopify Plus, custom apps, WordPress/WooCommerce, APIs, SaaS and AI builds for global clients |
+| <img src="assets/orgs/invisible-tile.svg" alt="Invisible Technologies" width="30" height="30"> | **Master Software Engineering Specialist (AI)** | Invisible Technologies | Sep 2025 – Present | **1+&nbsp;yr** | AI automation pipelines, evaluation workflows, backend integration and process scalability |
+| <img src="assets/orgs/fiverr-tile.svg" alt="Fiverr" width="30" height="30"> | **Fiverr Pro (Vetted) Full-Stack & Shopify Developer** | Fiverr | Jan 2017 – Present | **10&nbsp;yrs** | Vetted by the Fiverr Pro team; Shopify Plus, custom apps, WordPress/WooCommerce, APIs, SaaS and AI builds for global clients |
 
 ### 📂 Previous Experience
 
 | | Position | Company | Duration | Time | Key Achievements |
 |:-:|---|---|---|:-:|---|
-| <img src="assets/orgs/microsoft-tile.svg" alt="Microsoft" height="30"> | **Junior Software Engineer Intern** | Microsoft (Copilot team, MSFT264) | 2024 – 2025 | **1&nbsp;yr** | Backend development with Node.js, Express.js and PostgreSQL; scalable API services |
-| <img src="assets/orgs/outlier-tile.svg" alt="Outlier AI" height="30"> | **AI Content Evaluator** | SRT (Meta) – Outlier AI | 2024 – 2025 | **1&nbsp;yr** | AI response validation, multilingual content evaluation (Bengali), linguistic QA |
+| <img src="assets/orgs/microsoft-tile.svg" alt="Microsoft" width="30" height="30"> | **Junior Software Engineer Intern** | Microsoft (Copilot team, MSFT264) | 2024 – 2025 | **1&nbsp;yr** | Backend development with Node.js, Express.js and PostgreSQL; scalable API services |
+| <img src="assets/orgs/outlier-tile.svg" alt="Outlier AI" width="30" height="30"> | **AI Content Evaluator** | SRT (Meta) – Outlier AI | 2024 – 2025 | **1&nbsp;yr** | AI response validation, multilingual content evaluation (Bengali), linguistic QA |
 | 🎙️ | **Bengali Native Speaker** | Babel Audio | 2024 – 2025 | **1&nbsp;yr** | Voice data contribution and linguistic validation for speech recognition models |
-| <img src="assets/orgs/dsplace-tile.svg" alt="DSPLACE Inc" height="30"> | **Chief Technology Officer (CTO)** | DSPLACE Inc | Dec 2019 – Sep 2024 | **5&nbsp;yrs** | Shopify development, custom coding, APIs, GraphQL, Meta Ads integration, tech strategy |
+| <img src="assets/orgs/dsplace-tile.svg" alt="DSPLACE Inc" width="30" height="30"> | **Chief Technology Officer (CTO)** | DSPLACE Inc | Dec 2019 – Sep 2024 | **5&nbsp;yrs** | Shopify development, custom coding, APIs, GraphQL, Meta Ads integration, tech strategy |
 | 🖥️ | **UI Engineer** | freelancer.com | Jan 2017 – Oct 2021 | **5&nbsp;yrs** | Part-time front-end and interface work for clients |
-| <img src="assets/orgs/upwork-tile.svg" alt="Upwork" height="30"> | **Full Stack Developer (Top Rated)** | Upwork | Jul 2013 – Aug 2024 | **11&nbsp;yrs** | 1,000+ projects delivered, MERN stack specialisation, international client management |
+| <img src="assets/orgs/upwork-tile.svg" alt="Upwork" width="30" height="30"> | **Full Stack Developer (Top Rated)** | Upwork | Jul 2013 – Aug 2024 | **11&nbsp;yrs** | 1,000+ projects delivered, MERN stack specialisation, international client management |
 
 <sub>Times are rounded. Roles ran in parallel, so they add up to more than the 14 calendar years from 2013 to today.</sub>
 
@@ -111,7 +111,7 @@ gantt
 
 <div align="center">
 
-<img src="assets/orgs/nsu-tile.svg" alt="North South University" height="64">
+<img src="assets/orgs/nsu-tile.svg" alt="North South University" width="64" height="64">
 
 ### 📚 North South University
 **Bachelor of Science in Computer Science & Engineering (CSE)**<br>
