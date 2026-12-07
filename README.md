@@ -85,14 +85,14 @@ gantt
 
 ### 🚀 Current Roles
 
-| | Position | Company | Duration | Time | Key Responsibilities |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Position | Company | Duration | Time | Key Responsibilities |
 |:-:|---|---|---|:-:|---|
 | <img src="assets/orgs/invisible-tile.svg" alt="Invisible Technologies" width="30" height="30"> | **Master Software Engineering Specialist (AI)** | Invisible Technologies | Sep 2025 – Present | **1+&nbsp;yr** | AI automation pipelines, evaluation workflows, backend integration and process scalability |
 | <img src="assets/orgs/fiverr-tile.svg" alt="Fiverr" width="30" height="30"> | **Fiverr Pro (Vetted) Full-Stack & Shopify Developer** | Fiverr | Jan 2017 – Present | **10&nbsp;yrs** | Vetted by the Fiverr Pro team; Shopify Plus, custom apps, WordPress/WooCommerce, APIs, SaaS and AI builds for global clients |
 
 ### 📂 Previous Experience
 
-| | Position | Company | Duration | Time | Key Achievements |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Position | Company | Duration | Time | Key Achievements |
 |:-:|---|---|---|:-:|---|
 | <img src="assets/orgs/microsoft-tile.svg" alt="Microsoft" width="30" height="30"> | **Junior Software Engineer Intern** | Microsoft (Copilot team, MSFT264) | 2024 – 2025 | **1&nbsp;yr** | Backend development with Node.js, Express.js and PostgreSQL; scalable API services |
 | <img src="assets/orgs/outlier-tile.svg" alt="Outlier AI" width="30" height="30"> | **AI Content Evaluator** | SRT (Meta) – Outlier AI | 2024 – 2025 | **1&nbsp;yr** | AI response validation, multilingual content evaluation (Bengali), linguistic QA |
